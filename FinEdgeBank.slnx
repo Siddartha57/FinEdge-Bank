@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FinEdgeBank.Tests/FinEdgeBank.Tests.csproj" />
+  <Project Path="FinEdgeBank/FinEdgeBank.csproj" />
+</Solution>

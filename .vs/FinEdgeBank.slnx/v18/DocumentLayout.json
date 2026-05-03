@@ -1,0 +1,374 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\models\\beneficiary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\models\\beneficiary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\models\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\models\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\helpers\\datetimehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\helpers\\datetimehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\services\\implementations\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\services\\implementations\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\dtos\\common\\paginatedresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\dtos\\common\\paginatedresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\dtos\\auth\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\dtos\\auth\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\dtos\\auth\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\dtos\\auth\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\dtos\\common\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\dtos\\common\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\dtos\\common\\apiresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\dtos\\common\\apiresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\dtos\\loan\\loantypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\dtos\\loan\\loantypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\models\\loanrepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\models\\loanrepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\models\\loantype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\models\\loantype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\models\\customerdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\models\\customerdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|c:\\users\\ssiva\\source\\repos\\finedgebank\\finedgebank\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365C4C40-27F3-6159-39E7-E2F758BA5A51}|FinEdgeBank\\FinEdgeBank.csproj|solutionrelative:finedgebank\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Data\\AppDbContext.cs*",
+              "RelativeToolTip": "FinEdgeBank\\Data\\AppDbContext.cs*",
+              "ViewState": "AgIAAOUBAAAAAAAAAAAAAO0BAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:49:15.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\appsettings.json",
+              "RelativeDocumentMoniker": "FinEdgeBank\\appsettings.json",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\appsettings.json",
+              "RelativeToolTip": "FinEdgeBank\\appsettings.json",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvw8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-13T02:21:30.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ErrorResponse.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\DTOs\\Common\\ErrorResponse.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\DTOs\\Common\\ErrorResponse.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\DTOs\\Common\\ErrorResponse.cs",
+              "RelativeToolTip": "FinEdgeBank\\DTOs\\Common\\ErrorResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T05:28:19.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApiResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\DTOs\\Common\\ApiResponseDto.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\DTOs\\Common\\ApiResponseDto.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\DTOs\\Common\\ApiResponseDto.cs",
+              "RelativeToolTip": "FinEdgeBank\\DTOs\\Common\\ApiResponseDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T05:27:31.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Program.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\Program.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Program.cs",
+              "RelativeToolTip": "FinEdgeBank\\Program.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAAHIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T05:23:47.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\Models\\Account.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\Account.cs",
+              "RelativeToolTip": "FinEdgeBank\\Models\\Account.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA8wBEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T10:56:57.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DateTimeHelper.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Helpers\\DateTimeHelper.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\Helpers\\DateTimeHelper.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Helpers\\DateTimeHelper.cs",
+              "RelativeToolTip": "FinEdgeBank\\Helpers\\DateTimeHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T05:00:20.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Bank.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\Bank.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\Models\\Bank.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\Bank.cs",
+              "RelativeToolTip": "FinEdgeBank\\Models\\Bank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T10:54:10.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Beneficiary.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\Beneficiary.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\Models\\Beneficiary.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\Beneficiary.cs",
+              "RelativeToolTip": "FinEdgeBank\\Models\\Beneficiary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:16:46.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PaginatedResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\DTOs\\Common\\PaginatedResponseDto.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\DTOs\\Common\\PaginatedResponseDto.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\DTOs\\Common\\PaginatedResponseDto.cs",
+              "RelativeToolTip": "FinEdgeBank\\DTOs\\Common\\PaginatedResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T05:28:49.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Services\\Implementations\\EmailService.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\Services\\Implementations\\EmailService.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Services\\Implementations\\EmailService.cs",
+              "RelativeToolTip": "FinEdgeBank\\Services\\Implementations\\EmailService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T04:56:28.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\DTOs\\Auth\\RegisterRequestDto.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\DTOs\\Auth\\RegisterRequestDto.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\DTOs\\Auth\\RegisterRequestDto.cs",
+              "RelativeToolTip": "FinEdgeBank\\DTOs\\Auth\\RegisterRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T05:29:35.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChangePasswordDto.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\DTOs\\Auth\\ChangePasswordDto.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\DTOs\\Auth\\ChangePasswordDto.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\DTOs\\Auth\\ChangePasswordDto.cs",
+              "RelativeToolTip": "FinEdgeBank\\DTOs\\Auth\\ChangePasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T05:30:28.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoanTypeDto.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\DTOs\\Loan\\LoanTypeDto.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\DTOs\\Loan\\LoanTypeDto.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\DTOs\\Loan\\LoanTypeDto.cs",
+              "RelativeToolTip": "FinEdgeBank\\DTOs\\Loan\\LoanTypeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T05:02:00.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\Transaction.cs",
+              "RelativeToolTip": "FinEdgeBank\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:17:59.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Loan.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\Loan.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\Models\\Loan.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\Loan.cs",
+              "RelativeToolTip": "FinEdgeBank\\Models\\Loan.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA2wA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:01:52.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoanRepayment.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\LoanRepayment.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\Models\\LoanRepayment.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\LoanRepayment.cs",
+              "RelativeToolTip": "FinEdgeBank\\Models\\LoanRepayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:04:55.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoanType.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\LoanType.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\Models\\LoanType.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\LoanType.cs",
+              "RelativeToolTip": "FinEdgeBank\\Models\\LoanType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:00:03.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Branch.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\Branch.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\Models\\Branch.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\Branch.cs",
+              "RelativeToolTip": "FinEdgeBank\\Models\\Branch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T10:55:07.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CustomerDetail.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\CustomerDetail.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\Models\\CustomerDetail.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\CustomerDetail.cs",
+              "RelativeToolTip": "FinEdgeBank\\Models\\CustomerDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T10:48:24.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\Models\\Role.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\Role.cs",
+              "RelativeToolTip": "FinEdgeBank\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T06:04:44.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\User.cs",
+              "RelativeDocumentMoniker": "FinEdgeBank\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\ssiva\\source\\repos\\FinEdgeBank\\FinEdgeBank\\Models\\User.cs",
+              "RelativeToolTip": "FinEdgeBank\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T05:52:44.063Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

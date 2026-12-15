@@ -25,6 +25,7 @@ namespace FinEdgeBank.Tests.Services
         {
             var options = new DbContextOptionsBuilder<AppDbContext>()
                 .UseInMemoryDatabase(databaseName: Guid.NewGuid().ToString())
+                .ConfigureWarnings(warnings => warnings.Ignore(Microsoft.EntityFrameworkCore.Diagnostics.InMemoryEventId.TransactionIgnoredWarning))
                 .Options;
 
             var context = new AppDbContext(options);
@@ -34,7 +35,7 @@ namespace FinEdgeBank.Tests.Services
             var user = new User
             {
                 UserId = 1, Email = "cust@test.com", FirstName = "Test", LastName = "User",
-                Gender = "Male", PasswordHash = "hash", PhoneNumber = "123", RoleId = 1, Role = role
+                Gender = "Male", PasswordHash = BCrypt.Net.BCrypt.HashPassword("TestPass@123"), PhoneNumber = "123", RoleId = 1, Role = role
             };
             context.Users.Add(user);
             var bank = new Bank { BankId = 1, BankName = "FinEdge Bank" };
@@ -145,7 +146,7 @@ namespace FinEdgeBank.Tests.Services
 
             var service = new LoanService(context, _mockMapper.Object, NullLogger<LoanService>.Instance, new Mock<INotificationService>().Object);
 
-            var result = await service.PayEmiAsync(1, 1, 1, "hash");
+            var result = await service.PayEmiAsync(1, 1, 1, "TestPass@123");
 
             result.Should().NotBeNull();
             result.IsPaid.Should().BeTrue();
@@ -175,7 +176,7 @@ namespace FinEdgeBank.Tests.Services
             var service = new LoanService(context, _mockMapper.Object, NullLogger<LoanService>.Instance, new Mock<INotificationService>().Object);
 
             // Try paying EMI #2 before #1
-            Func<Task> act = async () => await service.PayEmiAsync(1, 1, 2, "hash");
+            Func<Task> act = async () => await service.PayEmiAsync(1, 1, 2, "TestPass@123");
 
             await act.Should().ThrowAsync<InvalidOperationException>()
                 .WithMessage("*EMI #1 is still unpaid*");
@@ -195,7 +196,7 @@ namespace FinEdgeBank.Tests.Services
 
             var service = new LoanService(context, _mockMapper.Object, NullLogger<LoanService>.Instance, new Mock<INotificationService>().Object);
 
-            Func<Task> act = async () => await service.PayEmiAsync(1, 1, 1, "hash");
+            Func<Task> act = async () => await service.PayEmiAsync(1, 1, 1, "TestPass@123");
 
             await act.Should().ThrowAsync<InvalidOperationException>()
                 .WithMessage("*still pending approval*");
@@ -219,7 +220,7 @@ namespace FinEdgeBank.Tests.Services
 
             var service = new LoanService(context, _mockMapper.Object, NullLogger<LoanService>.Instance, new Mock<INotificationService>().Object);
 
-            await service.PayEmiAsync(1, 1, 1, "hash");
+            await service.PayEmiAsync(1, 1, 1, "TestPass@123");
 
             var loan = await context.Loans.FindAsync(1);
             loan!.Status.Should().Be("Closed"); // Auto-closed when all EMIs paid

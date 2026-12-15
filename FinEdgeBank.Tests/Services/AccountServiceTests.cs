@@ -25,9 +25,19 @@ namespace FinEdgeBank.Tests.Services
         {
             var options = new DbContextOptionsBuilder<AppDbContext>()
                 .UseInMemoryDatabase(databaseName: Guid.NewGuid().ToString())
+                .ConfigureWarnings(warnings => warnings.Ignore(Microsoft.EntityFrameworkCore.Diagnostics.InMemoryEventId.TransactionIgnoredWarning))
                 .Options;
 
             var context = new AppDbContext(options);
+
+            var role = new Role { RoleId = 1, RoleName = "Customer" };
+            context.Roles.Add(role);
+            context.Users.Add(new User
+            {
+                UserId = 1, Email = "customer@test.com", FirstName = "Test", LastName = "Customer",
+                Gender = "Male", PasswordHash = BCrypt.Net.BCrypt.HashPassword("TestPass@123"),
+                PhoneNumber = "1234567890", RoleId = 1, Role = role
+            });
 
             // Seed Bank and Branch
             var bank = new Bank { BankId = 1, BankName = "FinEdge Bank", BankCode = "FEB" };
@@ -130,7 +140,7 @@ namespace FinEdgeBank.Tests.Services
             var service = new AccountService(context, _mockMapper.Object, NullLogger<AccountService>.Instance, new Mock<INotificationService>().Object);
 
             // Act
-            var result = await service.RequestAccountClosureAsync(1, 1, "hash");
+            var result = await service.RequestAccountClosureAsync(1, 1, "TestPass@123");
 
             // Assert
             result.Should().Contain("Account closure request submitted successfully");
@@ -160,7 +170,7 @@ namespace FinEdgeBank.Tests.Services
             var service = new AccountService(context, _mockMapper.Object, NullLogger<AccountService>.Instance, new Mock<INotificationService>().Object);
 
             // Act
-            Func<Task> act = async () => await service.RequestAccountClosureAsync(1, 1, "hash");
+            Func<Task> act = async () => await service.RequestAccountClosureAsync(1, 1, "TestPass@123");
 
             // Assert
             await act.Should().ThrowAsync<InvalidOperationException>()

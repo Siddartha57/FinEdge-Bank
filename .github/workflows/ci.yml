@@ -1,0 +1,54 @@
+
+name: FinEdge Bank CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+jobs:
+  backend:
+    name: Backend CI
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source code
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Restore dependencies
+        run: dotnet restore FinEdgeBank.slnx
+
+      - name: Build backend
+        run: dotnet build FinEdgeBank.slnx --no-restore
+
+      - name: Run unit tests
+        run: dotnet test FinEdgeBank.Tests/FinEdgeBank.Tests.csproj --no-build
+
+  frontend:
+    name: Frontend CI
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: finedge-client/package-lock.json
+
+      - name: Install dependencies
+        working-directory: finedge-client
+        run: npm ci
+
+      - name: Build frontend
+        working-directory: finedge-client
+        run: npm run build

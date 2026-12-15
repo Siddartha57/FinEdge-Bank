@@ -1,0 +1,43 @@
+
+# =========================
+# .NET
+# =========================
+**/bin/
+**/obj/
+**/TestResults/
+.vs/
+*.user
+*.suo
+*.cache
+
+# =========================
+# React / Node.js
+# =========================
+**/node_modules/
+finedge-client/build/
+finedge-client/coverage/
+npm-debug.log*
+
+# =========================
+# Environment and Secrets
+# =========================
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+secrets.json
+
+# =========================
+# IDE and OS
+# =========================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/

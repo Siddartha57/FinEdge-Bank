@@ -473,7 +473,7 @@ function LandingPage() {
                       className="btn text-white rounded-pill px-4 py-3 fw-semibold border-0"
                       style={{ background: landingPalette.primaryGradient }}
                     >
-                      Open Account <i className="bi bi-arrow-right ms-1" />
+                      Open Account Now<i className="bi bi-arrow-right ms-1" />
                     </Link>
                     <Link to={APP_ROUTES.LOGIN} className="btn btn-outline-light rounded-pill px-4 py-3 fw-semibold">
                       Sign In
